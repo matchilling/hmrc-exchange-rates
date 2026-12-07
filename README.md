@@ -8,7 +8,7 @@
 Find foreign exchange rates issued by [His Majesty's Revenue and Customs][hmrc-url]
 in JSON format from __Jan 2015__ till __Dec 2026__.
 
-__Last update: Sun Dec  6 03:14:05 UTC 2026__
+__Last update: Mon Dec  7 03:16:17 UTC 2026__
 
 ## Usage
 
