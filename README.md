@@ -6,9 +6,9 @@
 
 # 🇬🇧 HMRC Exchange Rates API for Customs & VAT [![Update Rates Cron Job](https://github.com/matchilling/hmrc-exchange-rates/actions/workflows/update_rates_cron_job.yml/badge.svg)](https://github.com/matchilling/hmrc-exchange-rates/actions/workflows/update_rates_cron_job.yml)
 Find foreign exchange rates issued by [His Majesty's Revenue and Customs][hmrc-url]
-in JSON format from __Jan 2015__ till __Dec 2026__.
+in JSON format from __Jan 2015__ till __Jan 2027__.
 
-__Last update: Wed Dec 23 03:12:30 UTC 2026__
+__Last update: Thu Dec 24 03:12:20 UTC 2026__
 
 ## Usage
 
